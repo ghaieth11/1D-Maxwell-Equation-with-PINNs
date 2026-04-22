@@ -1,0 +1,5 @@
+deepxde==1.11.1
+numpy>=1.22.0
+matplotlib>=3.5.0
+# DeepXDE nécessite un backend. PyTorch est généralement le plus simple à installer pour les projets étudiants.
+torch>=2.0.0
